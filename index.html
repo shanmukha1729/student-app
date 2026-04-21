@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Info App</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f2f2;
+            text-align: center;
+            margin-top: 100px;
+        }
+
+        .box {
+            background-color: white;
+            padding: 30px;
+            width: 300px;
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+    <h1>Student Info App</h1>
+    <p>Name: Ayyappa</p>
+    <p>Course: Computer Science</p>
+
+    <button onclick="showMessage()">Click Me</button>
+
+    <p id="msg"></p>
+</div>
+
+<script>
+function showMessage()
+{
+    document.getElementById("msg").innerHTML =
+    "App successfully deployed using Git!";
+}
+</script>
+
+</body>
+</html>
